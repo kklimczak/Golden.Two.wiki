@@ -9,6 +9,7 @@ Sprawozdanie:
 Wydrukowac i wrzucic na wikampa!
 
 TIPY:
+
 	wariancja - wykresy symetryczne
 	rozklad ćwiartkowy - wykresy niesymetryczne
 
